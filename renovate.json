@@ -9,6 +9,11 @@
 		{
 			"matchUpdateTypes": ["minor", "patch", "digest"],
 			"automerge": true
+		},
+		{
+			"description": "Group Node.js updates",
+			"matchPackageNames": ["node", "gcr.io/distroless/nodejs*", "docker.io/node"],
+			"groupName": "Node.js"
 		}
 	]
 }
