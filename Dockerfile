@@ -1,6 +1,6 @@
 # syntax=docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
-FROM docker.io/node:26@sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a AS base
+FROM docker.io/node:26@sha256:dbb2466ce9312874d6fb2e7424c0b85a11ba3da17d1c322d0760c78c47d031ff AS base
 
 # Install dependencies only when needed
 FROM base AS deps
@@ -35,7 +35,7 @@ RUN \
   fi
 
 # Production image, copy all the files and run next
-FROM gcr.io/distroless/nodejs26:nonroot@sha256:856db4bb580bcae43603aeba041fb63ed778add6d65a48a09dcdf6005a271b2c
+FROM gcr.io/distroless/nodejs26:nonroot@sha256:98f3e55809fbef854a14bbcfc7a83e70906ff818643b60ff1c997a1c9ff49ac9
 WORKDIR /app
 
 ENV NODE_ENV=production
